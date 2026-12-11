@@ -37,7 +37,7 @@ Entrées ARP statiques, Dynamic ARP Inspection (DAI), chiffrement de bout en bou
 Voir le lab de mitigation : [tp-arp-spoofing](https://github.com/Bazzar-Wafa/tp-arp-spoofing)
 
 ## Contenu
-- 📄 [Rapport complet (PDF)](./Rapport_TP_ARP_Poisoning_DOS_MitM_Wafa_Bazzar.pdf)
+- 📄 [Rapport complet (PDF)](./Rapport_TP_ARP_Poisoning_DOS%26MitM_Wafa_Bazzar.pdf)
 
 ## Compétences mises en œuvre
 Sécurité réseau L2 · ARP · GNS3 · Analyse de trafic (CommView) · Attaques DoS et MiM en laboratoire
